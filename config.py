@@ -23,7 +23,7 @@ PROCESSED_DATA_DIR = DATA_DIR / 'processed'
 #     'n_heads': 12,          # ← 原来是4，建议改为12
 #     'qkv_bias': True,
 # }
-# MODEL_ID = "/home/user/data/2025/wen/Pre_Models/GPT2"
+# MODEL_ID = "./GPT2"
 
 # # 训练参数
 # training_config = {

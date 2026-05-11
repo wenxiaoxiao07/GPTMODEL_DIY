@@ -50,7 +50,7 @@ model_config = {
     'qkv_bias': True,
 }
 
-MODEL_ID = "/home/user/data/2025/wen/Pre_Models/GPT2"
+MODEL_ID = "./GPT2"
 
 # 训练参数
 training_config = {

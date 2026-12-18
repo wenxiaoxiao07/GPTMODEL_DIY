@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpt-diy"
+version = "0.2.0"
+description = "A compact, readable GPT implementation for learning and experimentation."
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "GPTMODEL_DIY contributors" }]
+keywords = ["gpt", "transformer", "pytorch", "language-model", "text-classification", "education"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.2",
+    "transformers>=4.41,<5",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/wenxiaoxiao07/GPTMODEL_DIY"
+Repository = "https://github.com/wenxiaoxiao07/GPTMODEL_DIY"
+Issues = "https://github.com/wenxiaoxiao07/GPTMODEL_DIY/issues"
+
+[project.scripts]
+gpt-diy = "gpt_diy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+extend-exclude = [".git", ".venv", "data", "checkpoints", "logs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["gpt_diy", "support"]
+
+[tool.ruff.format]
+quote-style = "double"

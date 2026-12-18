@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Test, lint and coverage tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Training artifacts and generated data
+checkpoints/
+models/
+logs/
+data/processed/
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter and local configuration
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Github
+.github/
